@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11709.299 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Marzan_IT201WMT_LabExam2_Midterm", "Marzan_IT201WMT_LabExam2_Midterm.csproj", "{BFC18594-9D67-4752-9DAE-A08405C1B5B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BFC18594-9D67-4752-9DAE-A08405C1B5B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFC18594-9D67-4752-9DAE-A08405C1B5B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFC18594-9D67-4752-9DAE-A08405C1B5B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFC18594-9D67-4752-9DAE-A08405C1B5B8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {75EA49F1-7CE3-444E-ACAB-3F5D51A8F631}
+	EndGlobalSection
+EndGlobal
